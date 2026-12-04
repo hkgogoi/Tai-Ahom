@@ -48,7 +48,8 @@
     return `<article class="source-row"><div><h3>${e(source.title)}</h3><p>${e(source.category.replaceAll('_',' '))} · ${e(format)}${file?' · '+fileSize(file.bytes):''}</p>
     ${source.bibliography?`<p>${e(source.bibliography)}</p>`:''}${source.description?`<p>${e(source.description)}</p>`:''}
     ${source.subjects?`<div class="tags">${source.subjects.map(subject=>`<span class="tag">${e(subject)}</span>`).join('')}</div>`:''}
-    ${file?`<p>${e(file.credit)} ${e(file.rights)}${file.evidence_url?' · '+link(file.evidence_url,'Publication source'):''}</p>`:'<p>Catalogue record only. A public copy is unavailable.</p>'}
+    ${file?`<p>${e(file.credit)} ${e(file.rights)}${file.evidence_url?' · '+link(file.evidence_url,'Source or rights record'):''}${file.license_url?' · '+link(file.license_url,'Licence terms'):''}</p>
+    <details class="download-details"><summary>File details</summary><p>${count(file.bytes)} bytes · SHA-256<br><code>${e(file.sha256)}</code></p></details>`:'<p>Catalogue record only. A public copy is unavailable.</p>'}
     ${relatedSources(source)}${source.research_id?`<p><a href="#research">Read the research summary →</a></p>`:''}
     </div>${file?downloadLink(file):''}</article>`;
   }

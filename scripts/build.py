@@ -67,7 +67,7 @@ def main():
     args=parser.parse_args()
     if bool(args.private_pack) != bool(args.private_output): parser.error('Private pack and private output must be provided together.')
     version=json.loads((ROOT/'package.json').read_text(encoding='utf-8'))['version']
-    data={'version':version,'date':'2026-11-12','works':load('works.json'),'catalogue':load('catalogue.json'),
+    data={'version':version,'date':'2026-11-13','works':load('works.json'),'catalogue':load('catalogue.json'),
           'coverage':load('bar-amra-coverage.json'),'research':load('research.json'),'rights':load('rights.json'),'report':load('import-report.json')}
     dist=ROOT/'dist'
     documents=load('public-documents.json')
@@ -84,7 +84,9 @@ def main():
         document=documents.get(source['id'])
         if document:
             stage_document(dist, document)
-            source['download']={key: document[key] for key in ('filename','bytes','credit','rights','evidence_url') if key in document}
+            source['download']={key: document[key] for key in (
+                'filename','bytes','sha256','credit','rights','evidence_url','license_url'
+            ) if key in document}
             source['download']['href']='documents/'+document['filename']
     (dist/'catalogue-data.js').write_text('window.ARCHIVE = '+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
     records=[]

@@ -88,5 +88,96 @@
     "credit": "Poppy Gogoi, Stephen Morey and Pittayawat Pittayaporn. Journal of the Southeast Asian Linguistics Society 13.2 (2020), pp. 14–42. University of Hawaiʻi Press. Publisher PDF, unchanged.",
     "rights": "Creative Commons Attribution Licence, as stated in the article.",
     "evidence_url": "https://hdl.handle.net/10524/52468"
+  },
+  "1OfhHTd1zTW8gK5cZE5NzNP1Zkgrz7tLS": {
+    "filename": "bar-amra-coverage-note.pdf",
+    "sha256": "3b58b2a7c4aa8b6be3304526fb458f3f395f6b21c21231230cbf2a222674939d",
+    "bytes": 3046,
+    "credit": "Tai-Ahom Research Atlas. Text-only public summary of the 19 October 2026 evidence review. Includes coverage figures, editorial decisions and bibliographic locators.",
+    "rights": "Project publication.",
+    "evidence_url": "https://hkgogoi.github.io/Tai-Ahom/#coverage"
+  },
+  "1j3VggWyrouc50lODppYR5-lGcN_rCOWi": {
+    "filename": "ahom-rule-sacrifice-sati-source-note.pdf",
+    "sha256": "a1099fb307fabb9f6684c7232f1b15f91444dfbcdec8bffba3411ddcf405d924",
+    "bytes": 441840,
+    "credit": "Tai-Ahom Research Atlas. Edited project note with three pages from the 1930 Ahom-Buranji, translated and edited by Golap Chandra Barua and digitized by the Digital Library of India and Internet Archive. Other works are cited by link and page reference.",
+    "rights": "Project publication. Historical plates are public domain in India and the United States.",
+    "evidence_url": "https://archive.org/details/in.ernet.dli.2015.450867"
+  },
+  "1uhnXkaRABvmZ-6kMKtG4ee17nKf9zb5d": {
+    "filename": "notes-on-ahom-grierson-1902.pdf",
+    "sha256": "226a61e7ca998f2b45cc1e1bb5787864c2bebebe8fa68c27856b9742da45e9cf",
+    "bytes": 3194417,
+    "credit": "George Abraham Grierson. Notes on Āhom. Zeitschrift der Deutschen Morgenländischen Gesellschaft 56 (1902), pp. 1–59. Extract from the Internet Archive volume scan.",
+    "rights": "Public domain (India and United States).",
+    "evidence_url": "https://archive.org/details/zeitschriftderde0056prof"
+  },
+  "1_I9PC9dktjZYf9p3HBbt6jSxFlOQ3800": {
+    "filename": "ahom-cosmogony-grierson-1904.pdf",
+    "sha256": "541500974ec66feceb9f4f6632a06593483dfed456ad78c541a3db3782ed0c7a",
+    "bytes": 4531990,
+    "credit": "George Abraham Grierson. An Ahom Cosmogony, with a Translation and a Vocabulary of the Ahom Language. Journal of the Royal Asiatic Society (April 1904), pp. 181–232. Extract from the Digital Library of India volume scan.",
+    "rights": "Public domain (India and United States).",
+    "evidence_url": "https://archive.org/details/in.ernet.dli.2015.55139"
+  },
+  "1cyMZkgCh6mw3bC6dth4Lskp2tcdpJ4Zi": {
+    "filename": "ahom-legend-of-creation-cochrane-1911.pdf",
+    "sha256": "7d73a3498e6969b130fefa423105ee764e7dbe5f5f748f111df7a3e6bcffd553",
+    "bytes": 1053348,
+    "credit": "Wilbur Willis Cochrane. An Ahom (Shan) Legend of Creation (from an Old MS.). Journal of the Royal Asiatic Society (October 1911), pp. 1132–1142. Extract from the IGNCA volume scan with the two shared pages cropped.",
+    "rights": "Public domain (India and United States).",
+    "evidence_url": "https://archive.org/details/in.gov.ignca.24631"
+  },
+  "1pZIX6gc2ITHBKmReti7NPZfIPdVhH_5d": {
+    "filename": "origin-of-the-ahoms-gurdon-1913.pdf",
+    "sha256": "97fe401144fc2da05992d596769f38829983df68ed3f9925ea6e5d63c0680b74",
+    "bytes": 4735913,
+    "credit": "Philip Richard Thornhagh Gurdon. The Origin of the Āhoms. Journal of the Royal Asiatic Society (April 1913), pp. 283–287 and accompanying plate. Extract from the Digital Library of India volume scan.",
+    "rights": "Public domain (India and United States).",
+    "evidence_url": "https://archive.org/details/in.ernet.dli.2015.283420"
+  },
+  "1yumWElOn6ooImtbvDaloGhy_qzwcKckI": {
+    "filename": "ahom-dictionary-review-gurdon-1923.pdf",
+    "sha256": "a995a95a901c5b24250cb8b8837886a1b14c68ce1dc74faa0d2fcf406137a858",
+    "bytes": 595574,
+    "credit": "Philip Richard Thornhagh Gurdon. Review of the Ahom–Assamese–English Dictionary. Journal of the Royal Asiatic Society (April 1923), pp. 303–307. Extract from the Archaeological Survey of India volume scan with the two shared pages cropped.",
+    "rights": "Public domain (India and United States).",
+    "evidence_url": "https://archive.org/details/dli.ministry.15631"
+  },
+  "1rtU1igWWyxK_bFQ-2_ZVlAv3JGr3tdpc": {
+    "filename": "coinage-of-assam-allan-1909.pdf",
+    "sha256": "b8875a6b141beccd0eeb313e45b7129e948a8189326260d7782e7667eee3ea25",
+    "bytes": 3527723,
+    "credit": "John Allan. The Coinage of Assam. Numismatic Chronicle, fourth series, 9 (1909), pp. 300–331 and plates XXIII–XXV. Extract from the Digital Library of India volume scan.",
+    "rights": "Public domain (India and United States).",
+    "evidence_url": "https://archive.org/details/in.ernet.dli.2015.152276"
+  },
+  "1yJVavHmsCGiVOKNHP1brme9twKIabLg0": {
+    "filename": "tonal-change-tai-languages-morey-2005.pdf",
+    "sha256": "7527fa07966a0f847ead45e7d00185a8fa4abce1ca457aee18d2cdcfd7c352ef",
+    "bytes": 2317068,
+    "credit": "Stephen Morey. Tonal Change in the Tai Languages of Northeast India. Linguistics of the Tibeto-Burman Area 28.2 (2005), pp. 139–202. The unchanged 64-page DOI edition matches the rights record checksum. Rights holder listed as the University of California, Berkeley.",
+    "rights": "CC BY-SA 4.0 International.",
+    "evidence_url": "https://ezid.cdlib.org/id/doi:10.15144/LTBA-28.2.139",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "10LrmVKeaSTT9dyrDF1__Nll0_iLgaD3G": {
+    "filename": "documentation-tai-ahom-manuscripts-sharma-2020.pdf",
+    "sha256": "65656f4d000032741a24785d87675f655c3936f49a7aa925a3d345f250deed50",
+    "bytes": 1584729,
+    "credit": "Nilakshi Sharma. Documentation of Tai Ahom Manuscripts: Digital Archiving of Dead Language. DESIDOC Journal of Library & Information Technology 40.5 (2020), pp. 286–291. Version of record, unchanged. © 2020 DESIDOC.",
+    "rights": "CC BY-NC-ND 2.5 India.",
+    "evidence_url": "https://www.drdo.gov.in/drdo/sites/default/files/inline-files/PublishersPolicy.pdf",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.5/in/"
+  },
+  "1R5vDr5IypX_gK0aRSi1lxgO9N53C6WwB": {
+    "filename": "natural-resources-ahom-religion-gogoi-2021.pdf",
+    "sha256": "2460e43d9cb99998b34b5456eaa6acd8e5341e1e7446ad302cdaeb7733e65be9",
+    "bytes": 217486,
+    "credit": "Himadri Gogoi. Natural Resources and Ahom Religion. Turkish Online Journal of Qualitative Inquiry 12.10 (2021), pp. 5275–5281. Version of record, unchanged.",
+    "rights": "CC BY-NC 4.0 International.",
+    "evidence_url": "https://tojqi.net/index.php/journal/article/view/8834",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
   }
 }

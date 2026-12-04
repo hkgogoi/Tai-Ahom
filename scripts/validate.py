@@ -42,7 +42,10 @@ expected_documents=set()
 for source_id, document in documents.items():
     assert sources[source_id]['format']=='application/pdf'
     assert re.fullmatch(r'[a-z0-9-]+\.pdf',document['filename'])
+    assert re.fullmatch(r'[0-9a-f]{64}',document['sha256'])
     assert document['rights'] and document['credit']
+    if 'license_url' in document:
+        assert document['license_url'].startswith('https://creativecommons.org/licenses/')
     assert all(url.startswith('https://') and 'drive.google.com' not in url for url in document.get('origins', []))
     path=dist/'documents'/document['filename']
     verify_document(path, document)
@@ -53,6 +56,11 @@ assert len(public_catalogue)==len(catalogue)
 assert {source['id']:source['download']['href'] for source in public_catalogue if 'download' in source}=={
     source_id:'documents/'+document['filename'] for source_id,document in documents.items()
 }
+for source in public_catalogue:
+    if 'download' in source:
+        document=documents[source['id']]
+        for key in ('filename','bytes','sha256','credit','rights','evidence_url','license_url'):
+            assert source['download'].get(key)==document.get(key), (source['id'],key)
 assert all('url' not in source for source in public_catalogue)
 for work in works:
     assert work['edition_id'] in sources

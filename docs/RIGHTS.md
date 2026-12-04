@@ -1,6 +1,6 @@
 # Reproduction review
 
-Checked 12 November 2026. Each public PDF has a source-specific entry in [the download manifest](../data/public-documents.json).
+Checked 13 November 2026. Each public PDF has a source-specific entry in [the download manifest](../data/public-documents.json).
 
 | Material | Evidence checked | Release decision |
 |---|---|---|
@@ -21,3 +21,15 @@ The user's private pack is a transformation of existing user-provided material, 
 Record the licence or permission and source credit for the exact file in the download manifest. The build validates the size and checksum and serves the PDF from the Atlas. The software licence covers application code.
 
 The public Nanzhao study uses plates from the 1930 *Ahom-Buranji* and the 1900 *Gazetteer of Upper Burma and the Shan States*, along with project maps based on Natural Earth. The public coin report omits the third-party cover photograph. The coin supplement and the Nanzhao PDF use public catalogue references where the research copies referred to the working collection.
+
+
+## Additional public downloads in 0.2.5
+
+- The Bar Amra coverage note contains project prose, counts and source locators. The longer review contains third-party manuscript and dictionary images and a published comparison figure. The public note links to the folio and gap index.
+- The note on sacrifice and sati includes printed pages 127–129 of the 1930 *Ahom-Buranji*. It cites the other sources by reference and link.
+- Six articles and reviews published from 1902 through 1923 use scans of the original journal volumes. The editors selected the relevant pages and cropped unrelated articles from shared pages where needed. The original works are in the public domain in India and the United States. See the [Indian Copyright Act](https://copyright.gov.in/Copyright_Act_1957/chapter_v.html) and the [U.S. Copyright Office’s 2026 public-domain summary](https://blogs.loc.gov/copyright/2025/12/lifecycle-of-copyright-1930-works-in-the-public-domain/).
+- Stephen Morey’s 2005 paper uses the unmodified 64-page DOI edition identified by the [California Digital Library rights record](https://ezid.cdlib.org/id/doi:10.15144/LTBA-28.2.139) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Nilakshi Sharma’s 2020 paper is shared in its original published form for noncommercial use under [DESIDOC’s publishing policy](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/PublishersPolicy.pdf) and [CC BY-NC-ND 2.5 India](https://creativecommons.org/licenses/by-nc-nd/2.5/in/).
+- Himadri Gogoi’s 2021 paper is shared in its original published form for noncommercial use under the [article’s CC BY-NC 4.0 notice](https://tojqi.net/index.php/journal/article/view/8834).
+
+The [British Library record for Nemi Mang](https://eap.bl.uk/archive-file/EAP373-20-5) limits access to research. EAP directs publishers to seek permission from the original custodians before redistributing images. The Atlas provides the archival locator.
