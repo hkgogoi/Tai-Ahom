@@ -179,5 +179,14 @@
     "rights": "CC BY-NC 4.0 International.",
     "evidence_url": "https://tojqi.net/index.php/journal/article/view/8834",
     "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "mudoi-2026-ahom-currency": {
+    "filename": "ahom-currency-mudoi-2026.pdf",
+    "sha256": "03abe5f3751e93460d0c7aeca4faafd4a77d4ae3553e9b036cf87cedd8d96004",
+    "bytes": 313566,
+    "credit": "Akashdeep Mudoi. © 2026 the author. Unmodified publisher PDF.",
+    "rights": "Creative Commons Attribution 4.0 International (CC BY 4.0).",
+    "evidence_url": "https://www.ijssr.com/papers/volume-3/issue-6/ijssr301525/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   }
 }

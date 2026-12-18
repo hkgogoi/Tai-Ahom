@@ -33,3 +33,7 @@ The public Nanzhao study uses plates from the 1930 *Ahom-Buranji* and the 1900 *
 - Himadri Gogoi’s 2021 paper is shared in its original published form for noncommercial use under the [article’s CC BY-NC 4.0 notice](https://tojqi.net/index.php/journal/article/view/8834).
 
 The [British Library record for Nemi Mang](https://eap.bl.uk/archive-file/EAP373-20-5) limits access to research. EAP directs publishers to seek permission from the original custodians before redistributing images. The Atlas provides the archival locator.
+
+## Mudoi’s Ahom currency study · 18 December 2026
+
+The [publisher record](https://www.ijssr.com/papers/volume-3/issue-6/ijssr301525/) and the first page of the PDF identify Akashdeep Mudoi as the author and license the work under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Atlas distributes the publisher PDF unchanged.

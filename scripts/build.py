@@ -67,7 +67,7 @@ def main():
     args=parser.parse_args()
     if bool(args.private_pack) != bool(args.private_output): parser.error('Private pack and private output must be provided together.')
     version=json.loads((ROOT/'package.json').read_text(encoding='utf-8'))['version']
-    data={'version':version,'date':'2026-11-13','works':load('works.json'),'catalogue':load('catalogue.json'),
+    data={'version':version,'date':'2026-12-18','works':load('works.json'),'catalogue':load('catalogue.json'),
           'coverage':load('bar-amra-coverage.json'),'research':load('research.json'),'rights':load('rights.json'),'report':load('import-report.json')}
     dist=ROOT/'dist'
     documents=load('public-documents.json')

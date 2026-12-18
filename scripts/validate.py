@@ -29,10 +29,10 @@ assert collections.Counter(r['confidence'] for r in bar)=={'B':819,'C':417}
 assert sum(r['headword_confidence']=='A' for r in bar)==4
 assert sum('unresolved-glyph' in r['flags'] for r in records if r['work']=='ma-likha')==5
 catalogue=read('catalogue.json')
-assert len(catalogue)==126
-assert len({s['id'] for s in catalogue})==126
+assert len(catalogue)==127
+assert len({s['id'] for s in catalogue})==127
 additions=read('catalogue-additions.json')
-assert catalogue[121:]==additions and len(additions)==5
+assert catalogue[121:]==additions and len(additions)==6
 sources={s['id']:s for s in catalogue}
 documents=read('public-documents.json')
 dist=ROOT/'dist'
@@ -107,4 +107,4 @@ for file in (ROOT/'dist').rglob('*'):
         page=file.read_text(encoding='utf-8').lower()
         assert not re.search(r'https?://(?:drive|docs)\.google\.com/',page),f'Unexpected Drive link: {file}'
         assert 'se=2026-' not in page,f'Unexpected temporary download credential: {file}'
-print(f'PASS: 4,637 locators; 126 catalogue records; {len(documents)} verified public downloads; coverage and research preserved.')
+print(f'PASS: 4,637 locators; {len(catalogue)} catalogue records; {len(documents)} verified public downloads; coverage and research preserved.')
