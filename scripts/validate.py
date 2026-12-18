@@ -29,10 +29,10 @@ assert collections.Counter(r['confidence'] for r in bar)=={'B':819,'C':417}
 assert sum(r['headword_confidence']=='A' for r in bar)==4
 assert sum('unresolved-glyph' in r['flags'] for r in records if r['work']=='ma-likha')==5
 catalogue=read('catalogue.json')
-assert len(catalogue)==127
-assert len({s['id'] for s in catalogue})==127
+assert len(catalogue)==128
+assert len({s['id'] for s in catalogue})==128
 additions=read('catalogue-additions.json')
-assert catalogue[121:]==additions and len(additions)==6
+assert catalogue[121:]==additions and len(additions)==7
 sources={s['id']:s for s in catalogue}
 documents=read('public-documents.json')
 dist=ROOT/'dist'

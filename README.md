@@ -1,8 +1,8 @@
 # Tai-Ahom Research Atlas
 
-A mobile-friendly research archive for the Tai-Ahom manuscript collection. Release **0.2.6**, 18 December 2026.
+A mobile-friendly research archive for the Tai-Ahom manuscript collection. Release **0.2.7**, 18 December 2026.
 
-The Atlas indexes **4,637 records** across seven working collections and retains **127 catalogue entries**. [Documents and sources](https://hkgogoi.github.io/Tai-Ahom/#sources?available=1) lists 23 public PDFs with direct downloads, source credits, rights information and SHA-256 checksums. Entries awaiting publication clearance remain searchable.
+The Atlas indexes **4,637 records** across seven working collections and retains **128 catalogue entries**. [Documents and sources](https://hkgogoi.github.io/Tai-Ahom/#sources?available=1) lists 28 public PDFs with direct downloads, source credits, rights information and SHA-256 checksums. Entries awaiting publication clearance remain searchable.
 
 ## Public archive and private readings
 

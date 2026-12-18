@@ -188,5 +188,50 @@
     "rights": "Creative Commons Attribution 4.0 International (CC BY 4.0).",
     "evidence_url": "https://www.ijssr.com/papers/volume-3/issue-6/ijssr301525/",
     "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "17xRKDV2PpDK4IaaFNWrXGmwXnSOjsuy-": {
+    "filename": "numerals-tai-ahom-borah-2020.pdf",
+    "sha256": "d05d35c8864803be850abaae0e57833a96daef9849a61bbf109fe4e414a4c342",
+    "bytes": 964268,
+    "credit": "Udayan Borah. Numerals of the Tai-Ahom Language. Journal of Emerging Technologies and Innovative Research 7(10), 2020, pp. 3624–3630. JETIR2010472. Unmodified PDF.",
+    "rights": "CC BY 4.0.",
+    "evidence_url": "https://www.jetir.org/viewpaperforall.php?paper=JETIR2010472",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "1nG8wnBMawKUF-eEUWngOWV73TB4aFqT0": {
+    "filename": "neo-ahom-prodigal-son-terwiel-1989.pdf",
+    "sha256": "bb19b9383f52f3d6ebab830657d54153f465eb1e3b29e4e222826adec09c6a30",
+    "bytes": 1425544,
+    "credit": "B. J. Terwiel. Neo-Ahom and the Parable of the Prodigal Son. Bijdragen tot de Taal-, Land- en Volkenkunde 145(1), 1989, pp. 125–145. Unmodified PDF.",
+    "rights": "CC BY-NC 3.0.",
+    "evidence_url": "https://brill.com/view/journals/bki/145/1/article-p125_8.pdf",
+    "license_url": "https://creativecommons.org/licenses/by-nc/3.0/"
+  },
+  "1lWBKCVdeBLqWuc8LwlCfshBA0D-IXt08": {
+    "filename": "reading-a-dead-language-terwiel-1989.pdf",
+    "sha256": "dcbad60bc855e2a8b96a4031dcd1c49cec06d8498ab9a5ac07281d455d92bb2b",
+    "bytes": 2070187,
+    "credit": "B. J. Terwiel. Reading a Dead Language: Tai-Ahom and the Dictionaries. In Prosodic Analysis and Asian Linguistics, Pacific Linguistics C-104, 1989, pp. 283–296. Online edition 2015. DOI 10.15144/PL-C104.283. Unmodified PDF.",
+    "rights": "CC BY-SA 4.0.",
+    "evidence_url": "https://doi.org/10.15144/PL-C104.283",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "150jpM-LZNN4Vkq61QW6e3rlUYOxobNrd": {
+    "filename": "tai-lue-tai-ahom-obst-2020.pdf",
+    "sha256": "a7f3d29f0cf3d847b859d051f9f051122535dd6a82fa56654255c47392c4c406",
+    "bytes": 999799,
+    "credit": "Wolfgang Obst. Tai Lue and Tai Ahom: Foreign Domination and Colonization. International Journal of Social Science and Humanities Research 8(1), 2020, pp. 160–171. Unmodified PDF.",
+    "rights": "CC BY-NC 3.0.",
+    "evidence_url": "https://www.researchpublish.com/papers/tai-lue-and-tai-ahom-foreign-domination-and-colonization",
+    "license_url": "https://creativecommons.org/licenses/by-nc/3.0/"
+  },
+  "1DpBqddrmA8jKppBT88pe7ToMsqxb7A85": {
+    "filename": "ahom-hill-posa-ahmed-2019.pdf",
+    "sha256": "ecbfcee07dbfd9570ba3aa48ab6c9cdd2470117463263ae1b78411946da3357f",
+    "bytes": 310828,
+    "credit": "Rayhanul Ahmed. The Ahom-Hill Relation: An Analysis with Special Reference with Posa System. International Journal of Research - Granthaalayah 7(10), 2019, pp. 500–504. Unmodified PDF.",
+    "rights": "CC BY 4.0.",
+    "evidence_url": "https://www.granthaalayahpublication.org/journals/granthaalayah/article/view/6258",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   }
 }
